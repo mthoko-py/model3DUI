@@ -14,9 +14,11 @@ dependencies:
   cupertino_icons: ^1.0.8
 
   # Add these for your 3D model app:
-  file_picker: ^10.2.0
-  http: ^1.4.0 
-  model_viewer_plus: ^1.9.3
+  http: ^1.1.0
+  http_parser: ^4.0.2
+  image_picker: ^1.0.4
+  model_viewer_plus: ^1.7.2
+  path_provider: ^2.1.1
 
 dev_dependencies:
   flutter_test:
